@@ -386,8 +386,9 @@ address {
 
 .hero-photo-wrapper {
     width: 100%;
-    overflow: visible;
     height: auto;
+    overflow: visible;
+    background: var(--color-primary-dark);
 }
 
 .hero-photo-full {
