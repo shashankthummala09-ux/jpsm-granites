@@ -384,10 +384,18 @@ address {
     width: 100%;
 }
 
-.hero-images {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 0;
+.hero-photo-wrapper {
+    width: 100%;
+    overflow: visible;
+    height: auto;
+}
+
+.hero-photo-full {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    max-height: none;
 }
 
 .hero-image {
