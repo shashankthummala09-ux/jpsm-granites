@@ -384,18 +384,22 @@ address {
     width: 100%;
 }
 
+.hero-images {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+}
+
 .hero-image {
     width: 100%;
     height: auto;
-    min-height: 400px;
-    max-height: none;
     overflow: visible;
     background: var(--color-primary-dark);
 }
 
 .hero-image img {
     width: 100%;
-    height: auto;
+    height: 100%;
     object-fit: contain;
     display: block;
 }
@@ -1212,7 +1216,6 @@ address {
 
     .hero-image {
         height: auto;
-        min-height: 300px;
     }
 
     .hero-title {
@@ -1263,6 +1266,13 @@ address {
     }
 }
 
+@media (min-width: 769px) {
+    .footer-addresses {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-8);
+    }
+}
+
 @media (max-width: 480px) {
     .container {
         padding: 0 var(--space-4);
@@ -1270,7 +1280,6 @@ address {
 
     .hero-image {
         height: auto;
-        min-height: 250px;
     }
 
     .hero-title {
@@ -1493,12 +1502,15 @@ address {
     margin-top: var(--space-4);
 }
 
-.footer-address-divider {
-    display: block;
-    height: 1px;
-    background: rgba(255,255,255,0.1);
-    margin: var(--space-4) 0;
-    border: none;
+.footer-addresses {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    margin-bottom: var(--space-4);
+}
+
+.footer-addresses p {
+    margin: 0;
 }
 
 .footer-contact-links {
